@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register</title>
+    <link rel="stylesheet" href="./css/style.css">
+
+</head>
+<body>
+    
+    <nav>
+        <div class="hp_container">
+            
+            <div class="hp_logo">
+                <h1>WMAD Assignment Prj 1</h1>
+                <img src="./images/saylani_full_logo.png" alt="WMAD logo">   
+            </div><!--end of hp logo-->
+
+            <div class="hp_navbar">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./register.html">Register</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div><!--end of hp navigation bar-->
+
+            <div class="hp_profile">
+                <img class="profile" src="./images/profile.jpg" alt="Profile Picture not found">
+                <p>prepared by Junaid Alvi</p>
+            </div><!--end of hp profile-->
+
+        </div> <!--end of hp container-->
+    </nav>
+
+<div class="register_column">
+    <form action="submit_register.php" method="post">
+        <div class="register_form">
+            
+            <h2>Register</h2>
+            
+            <div class="form_row">
+                <label for="name">Name</label>
+                <input type="text" name="username" placeholder="Name" required>
+            </div>
+            
+            <div class="form_row">
+                <label for="email">Email</label>
+                <input type="email" name="email" placeholder="email" required>
+            </div>
+            
+            <div class="form_row">
+                <label for="password">Password</label>
+                <input type="password" name="password" placeholder="Password" required>
+            </div>
+            
+            <div class="form_row">
+                <label for="confirm_password">Confirm Password</label>
+                <input type="password" name="confirm_password" placeholder="Confirm Password" required>
+            </div>
+
+            <button type="submit" class="register_button">Register</button>
+
+        </div> <!--end of register form-->
+    </form> <!--end of form-->   
+</div> <!--end of register column-->
+    
+</body>
+</html>

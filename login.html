@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="hp_container">
+            
+            <div class="hp_logo">
+                <h1>WMAD Assignment Prj 1</h1>
+                <img src="./images/saylani_full_logo.png" alt="WMAD logo">   
+            </div><!--end of hp logo-->
+
+            <div class="hp_navbar">
+                <ul>
+                    <li><a href="./index.html">Home</a></li>
+                    <li><a href="./about.html">About Us</a></li>
+                    <li><a href="./register.html">Register</a></li>
+                    <li><a href="./login.html">Login</a></li>
+                    <li><a href="./contact.html">Contact Us</a></li>
+                </ul>
+            </div><!--end of hp navigation bar-->
+
+            <div class="hp_profile">
+                <img class="profile" src="./images/profile.jpg" alt="Profile Picture not found">
+                <p>prepared by Junaid Alvi</p>
+            </div><!--end of hp profile-->
+
+        </div> <!--end of hp container-->
+    </nav>
+    
+<div class="login_column">
+    <form action="submit_login.php" method="post">
+        <div class="login_form">
+            
+            <h2>Login</h2>
+            
+            <div class="form_row">
+                <label for="email">Email</label>
+                <input type="email" name="email" placeholder="email" required>
+            </div>
+            
+            <div class="form_row">
+                <label for="password">Password</label>
+                <input type="password" name="password" placeholder="Password" required>
+            </div>
+            
+            <button type="submit" class="login_button">Login</button>
+
+        </div> <!--end of login form-->
+    </form> <!--end of form-->
+    
+
+
+
+
+</body>
+</html>
